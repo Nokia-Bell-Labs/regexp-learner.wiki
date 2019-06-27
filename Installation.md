@@ -4,7 +4,7 @@
 
 ```
 sudo apt-get update
-sudo apt-get install git graphviz python3 python3-notebook
+sudo apt-get install git graphviz python3 python3-notebook python3-pytest
 ```
 
 ## Windows
@@ -23,10 +23,16 @@ cd ~/git/regexp-learner
 sudo python3 ./setup.py install
 ```
 
-# Test
+# Tests
 
-Check if you can import ̀lstar ̀ from your Python3 interpreter.
+1. Check if you can import ̀lstar ̀ from your Python3 interpreter.
 ```
 python3
 >>> import lstar
+```
+
+2. Go to `regexp-learner/tests` directory and run:
+
+```
+pytest-3
 ```

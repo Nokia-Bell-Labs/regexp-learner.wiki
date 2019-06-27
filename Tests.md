@@ -10,7 +10,7 @@ If it fails, just follow the [installation steps](https://github.com/nokia/regex
 
 # Check code
 
-`lstar` algorithm comes with a test suite that you can run as follows:
+`lstar` module comes with a test suite that you can run as follows:
 ```
 cd regexp-learner/tests
 pytest-3

@@ -4,7 +4,7 @@
 
 ```
 sudo apt-get update
-sudo apt-get install git graphviz python3 python3-notebook python3-pytest
+sudo apt-get install git graphviz python3 python3-notebook python3-numpy python3-pytest
 ```
 
 ## Windows

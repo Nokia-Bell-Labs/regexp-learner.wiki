@@ -22,17 +22,3 @@ git clone https://github.com/nokia/regexp-learner
 cd ~/git/regexp-learner
 sudo python3 ./setup.py install
 ```
-
-# Tests
-
-1. Check if you can import ̀lstar ̀ from your Python3 interpreter.
-```
-python3
->>> import lstar
-```
-
-2. Go to `regexp-learner/tests` directory and run:
-
-```
-pytest-3
-```

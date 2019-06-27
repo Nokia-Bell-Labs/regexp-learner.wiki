@@ -1,6 +1,6 @@
 # Check installation
 
-Just import ̀lstar ̀ from your Python3 interpreter.
+Just import `lstar` from your Python3 interpreter.
 ```
 python3
 >>> import lstar

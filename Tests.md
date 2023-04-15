@@ -15,6 +15,6 @@ If it fails, please follow the [installation steps](https://github.com/nokia/reg
 
 The `regexp_learner` module comes with a test suite that you can run as follows:
 ```
-cd regexp-learner/
-tox -e py
+poetry install --with tests
+poetry run pytest
 ```

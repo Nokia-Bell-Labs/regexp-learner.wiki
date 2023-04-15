@@ -18,3 +18,4 @@ The `regexp_learner` module comes with a test suite that you can run as follows:
 poetry install --with tests
 poetry run pytest
 ```
+See also [this page](https://github.com/nokia/regexp-learner/blob/master/docs/developers.md).
